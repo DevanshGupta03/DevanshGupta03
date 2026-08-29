@@ -1,99 +1,208 @@
 # Hi, I'm Devansh Gupta 👋
 
-### Aspiring Data Analyst | Excel | SQL | Python | Data Analytics
+### Aspiring Data Analyst | Excel | Python | Data Analytics
 
-B.Tech CSE graduate currently building practical skills in **Data Analytics, Business Intelligence, and Data Visualization** through hands-on projects and continuous learning.
+B.Tech CSE graduate focused on building practical skills in **Data Analytics, Data Visualization, and Business Analysis** through hands-on projects and continuous learning.
+
+> 📊 Learning by building, testing, improving, and documenting real projects.
 
 ---
 
 ## 👨‍💻 About Me
 
-- 📊 Currently focused on **Data Analytics**
-- 📈 Building practical projects using **Excel, SQL, and Python**
-- 🧹 Interested in **Data Cleaning, Analysis, Visualization, and Business Insights**
-- 🗄️ Working with databases and developing SQL skills
-- 💡 Interested in turning raw data into meaningful and actionable insights
-- 🚀 Learning through real-world datasets and practical business scenarios
+- 📊 Focused on building a career in **Data Analytics**
+- 📈 Hands-on experience with **Microsoft Excel and dashboard development**
+- 🐍 Currently developing my **Python fundamentals**
+- 🧹 Interested in **Data Cleaning, Data Analysis, Data Visualization, and Business Insights**
+- 💡 Interested in transforming raw data into meaningful and actionable insights
+- 🛠️ Comfortable working with structured datasets and business-oriented analytical scenarios
+- 🚀 Continuously improving my technical and analytical skills through practical work
 
 ---
 
 ## 🛠️ Skills & Tools
 
-### Data Analytics
-`Microsoft Excel` `SQL` `Python` `Data Analysis`
+### 📊 Data Analytics
 
-### Excel & Visualization
-`Pivot Tables` `Pivot Charts` `Slicers` `KPI Analysis` `Data Visualization`
+`Microsoft Excel` `Data Analysis` `Data Cleaning` `Data Transformation` `Data Visualization`
 
-### Databases
-`PostgreSQL` `SQLite`
+### 📈 Excel & Dashboarding
 
-### Programming & Tools
-`Python` `Git` `GitHub`
+`PivotTables` `PivotCharts` `Slicers` `KPI Analysis` `KPI Cards` `Excel Formulas` `Custom Number Formatting` `Dashboard Design` `Business Reporting`
 
----
+### 🐍 Programming
 
-## 📊 Featured Project
+`Python` `Python Fundamentals` `Lists` `Tuples` `Conditional Statements` `Loops`
 
-### 🇮🇳 Indian Sports Footwear E-Commerce Sales Analysis
+### 🗄️ Databases
 
-An India-focused e-commerce sales analysis project built using **Microsoft Excel**.
+`SQL` `PostgreSQL` `MySQL` `Relational Database Basics`
 
-The dataset was cleaned, transformed, and adapted from a publicly available source into an India-focused analytical scenario. The project focuses on sales performance, customer behavior, products, brands, states, and business KPIs.
+### ⚙️ Tools & Platforms
 
-**Tools:** Excel • Pivot Tables • Pivot Charts • Slicers • Data Visualization
+`Git` `GitHub` `VS Code`
 
-👉 **[View Project Repository](https://github.com/DevanshGupta03/Indian-Footwear-Sales-Analysis)**
+### 🤖 Additional
+
+`Generative AI` `Prompt Engineering`
 
 ---
 
-## 💼 Professional Experience
+## 📊 Featured Projects
 
-### Intern — KodNest
+### 🇮🇳 Indian Sports Footwear E-Commerce Sales Dashboard — Version 2
 
-**Apr 2025 – Dec 2025**
+**Improved & Refined Excel Dashboard**
 
-Gained practical exposure to software development, programming, databases, and modern development practices during my internship experience.
+An India-focused sports footwear e-commerce analysis developed using **Microsoft Excel**.
+
+This is the improved version of my initial footwear analysis project. The dataset and dashboard were further refined after reviewing and testing the earlier implementation.
+
+**Highlights:**
+
+- 📊 Interactive Excel Dashboard
+- 💰 Dynamic KPI Cards
+- 📈 Revenue Trend Analysis
+- 👟 Top Product Analysis
+- 🏷️ Brand Performance Analysis
+- 🗺️ State-wise Revenue Analysis
+- 👥 Customer Segment Analysis
+- 📦 Order Status Analysis
+- 🎛️ Interactive Slicers
+- 🧪 Dashboard Testing & Validation
+- 📐 Improved Data & Chart Readability
+
+**Tools:** `Excel` `PivotTables` `PivotCharts` `Slicers` `Excel Formulas` `Data Visualization`
+
+👉 [View Version 2 Repository](https://github.com/DevanshGupta03/Indian-Footwear-Sales-Dashboard)
 
 ---
 
-## 🎯 Extra-Curricular Activities
+### 🇮🇳 Indian Sports Footwear E-Commerce Sales Analysis — Version 1
 
-- 📸 Photography & Videography
-- 🎬 Media and Creative Content
-- 🤝 Team Coordination & Event Operations
-- 💡 Participation in student-led technology and creative initiatives
-- 🏆 Contributed to the organizing team of a 48-hour national-level hackathon
+**Initial Excel Dashboard**
+
+The initial version of my Indian sports footwear sales analysis project.
+
+This project established the foundation for the later refined version and provided practical experience with dataset preparation, PivotTables, PivotCharts, KPI analysis, slicers, and dashboard development.
+
+**Tools:** `Excel` `PivotTables` `PivotCharts` `Slicers` `Data Visualization`
+
+👉 [View Version 1 Repository](https://github.com/DevanshGupta03/Indian-Footwear-Sales-Analysis)
 
 ---
 
 ## 📚 Currently Learning
 
-- Advanced Excel
-- SQL for Data Analysis
-- Power BI
-- Python for Data Analysis
-- Statistics
-- Data Visualization
-- Business Intelligence
+### 🟢 Current Focus
 
-### Learning Roadmap
+- Advanced Excel
+- Python Fundamentals
+- Data Cleaning & Transformation
+- Data Visualization
+- Business-oriented Data Analysis
+- Practical Project Development
+
+> Currently focusing on strengthening fundamentals through consistent hands-on practice.
+
+---
+
+## 🎓 Education
+
+### Shivajirao Kadam Institute of Technology and Management
+
+**Bachelor of Technology (B.Tech.) — Computer Science and Engineering**
+
+**2021 – 2025** | **CGPA: 7.07 / 10**
+
+---
+
+## 📜 Technical Training & Certification
+
+### KodNest Technologies Pvt. Ltd.
+
+**Full Stack & Database Training**  
+**Apr 2025 – Dec 2025**
+
+Completed structured technical training covering:
+
+- SQL database querying
+- MongoDB fundamentals
+- Software development practices
+- Programming fundamentals
+
+### Certification
+
+**Generative AI Prompt Engineering — upGrad**
+
+---
+
+## 🏆 Leadership & Activities
+
+### 📌 Placement Coordinator — SKITM
+
+Coordinated recruitment activities and pre-placement support logistics for **130+ students**.
+
+### 📸 Founder — OASIS Photography Club, SKITM
+
+Managed team operations and digital media documentation for university events.
+
+### 💻 Core Team Member — SKITECH Innothon 2K24
+
+Supported event execution and logistical workflows for a **national-level hackathon**.
+
+---
+
+## 🔄 How I Learn
 
 ```text
-Excel
+Learn
   ↓
-SQL
+Practice
   ↓
-Power BI
+Build
   ↓
-Python for Data Analysis
+Test
   ↓
-Statistics & Advanced Data Visualization
+Identify Problems
+  ↓
+Improve
+  ↓
+Document
 ```
+
+My footwear analytics projects reflect this approach — starting with an initial implementation and later refining the analysis, dashboard structure, readability, and validation process.
+
+---
+
+## 🎯 Areas of Interest
+
+`Data Analytics` `Microsoft Excel` `Python` `Data Visualization` `Business Analysis` `Business Intelligence`
+
+---
 
 ## 🤝 Let's Connect
 
-I'm interested in connecting with people working in **Data Analytics, Business Intelligence, Data Visualization, SQL, Excel, and Python**.
+I'm interested in connecting with people working in **Data Analytics, Excel, Python, Data Visualization, and Business Intelligence**.
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/devansh-gupta-90aa14233)
-- 📸 [Instagram](https://www.instagram.com/)
+<p align="left">
+  <a href="https://www.linkedin.com/in/devansh-gupta-90aa14233">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.instagram.com/devansh_383_/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="https://github.com/DevanshGupta03">
+    <img src="https://img.shields.io/badge/GitHub-DevanshGupta03-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+
+### 📊 Learning • Building • Improving
+
+Thanks for visiting my profile! 👋
+
+</p>
