@@ -1,64 +1,94 @@
-# Hi, I'm Devansh Gupta 👋
+<div align="center">
 
-### Aspiring Data Analyst | Excel | Python | Data Analytics
+# 👋 Hi, I'm Devansh Gupta
 
-B.Tech CSE graduate focused on building practical skills in **Data Analytics, Data Visualization, and Business Analysis** through hands-on projects and continuous learning.
+### 📊 Aspiring Data Analyst | Excel | Python | Business Intelligence
 
-> 📊 Learning by building, testing, improving, and documenting real projects.
+**B.Tech CSE graduate** focused on building practical skills in **Data Analytics, Data Visualization, and Business Analysis** through hands-on projects and continuous learning.
+
+> *Learning by building, testing, improving, and documenting real projects.*
+
+<!-- Profile Visitor Counter -->
+<img src="https://komarev.com/ghpvc/?username=DevanshGupta03&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+
+<br>
+
+<p>
+  <a href="https://github.com/DevanshGupta03">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/devansh-gupta-90aa14233">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.instagram.com/devansh_383_/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+</p>
+
+<!-- GitHub Stats -->
+
+<img src="https://streak-stats.demolab.com?user=DevanshGupta03&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 📊 Focused on building a career in **Data Analytics**
-- 📈 Hands-on experience with **Microsoft Excel and dashboard development**
-- 🐍 Currently developing my **Python fundamentals**
-- 🧹 Interested in **Data Cleaning, Data Analysis, Data Visualization, and Business Insights**
-- 💡 Interested in transforming raw data into meaningful and actionable insights
-- 🛠️ Comfortable working with structured datasets and business-oriented analytical scenarios
-- 🚀 Continuously improving my technical and analytical skills through practical work
+- 🔍 Transforming raw data into meaningful and actionable business insights.
+- 📈 Hands-on experience with **Microsoft Excel** and interactive dashboard development.
+- 🐍 Currently strengthening my **Python** fundamentals for data analysis and manipulation.
+- 🧹 Interested in **Data Cleaning, Data Transformation, Data Visualization, and Reporting**.
+- 🚀 Continuously improving my technical and analytical skills by working with structured datasets and business-oriented scenarios.
 
 ---
 
 ## 🛠️ Skills & Tools
 
-### 📊 Data Analytics
+### 📊 Data & Business Intelligence
 
-`Microsoft Excel` `Data Analysis` `Data Cleaning` `Data Transformation` `Data Visualization`
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-005571?style=for-the-badge)
+![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-005571?style=for-the-badge)
+![Data Transformation](https://img.shields.io/badge/Data_Transformation-005571?style=for-the-badge)
+![Data Visualization](https://img.shields.io/badge/Data_Visualization-0078D4?style=for-the-badge)
+![Business Intelligence](https://img.shields.io/badge/Business_Intelligence-F2C811?style=for-the-badge&logoColor=black)
+![Business Reporting](https://img.shields.io/badge/Business_Reporting-0078D4?style=for-the-badge)
 
-### 📈 Excel & Dashboarding
+### 📈 Spreadsheets & Dashboards
 
-`PivotTables` `PivotCharts` `Slicers` `KPI Analysis` `KPI Cards` `Excel Formulas` `Custom Number Formatting` `Dashboard Design` `Business Reporting`
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Pivot Tables](https://img.shields.io/badge/Pivot_Tables-4B8B3B?style=for-the-badge)
+![Pivot Charts](https://img.shields.io/badge/Pivot_Charts-4B8B3B?style=for-the-badge)
+![Slicers](https://img.shields.io/badge/Slicers-4B8B3B?style=for-the-badge)
+![KPI Analysis](https://img.shields.io/badge/KPI_Analysis-FF6F00?style=for-the-badge)
+![Dashboard Design](https://img.shields.io/badge/Dashboard_Design-FF6F00?style=for-the-badge)
 
-### 🐍 Programming
+### 💻 Programming & Databases
 
-`Python` `Python Fundamentals` `Lists` `Tuples` `Conditional Statements` `Loops`
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 🗄️ Databases
+### ⚙️ Tools & Others
 
-`SQL` `PostgreSQL` `MySQL` `Relational Database Basics`
-
-### ⚙️ Tools & Platforms
-
-`Git` `GitHub` `VS Code`
-
-### 🤖 Additional
-
-`Generative AI` `Prompt Engineering`
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8A2BE2?style=for-the-badge)
 
 ---
 
-## 📊 Featured Projects
+## 🚀 Featured Projects
 
-### 🇮🇳 Indian Sports Footwear E-Commerce Sales Dashboard — Version 2
+### 🥇 [Indian Sports Footwear E-Commerce Sales Dashboard — V2](https://github.com/DevanshGupta03/Indian-Footwear-Sales-Dashboard)
 
-**Improved & Refined Excel Dashboard**
+**Role:** Data Analyst  
+**Tools:** Excel, PivotTables, PivotCharts, Slicers, Formulas
 
-An India-focused sports footwear e-commerce analysis developed using **Microsoft Excel**.
+An improved and interactive India-focused e-commerce analysis dashboard developed using **Microsoft Excel**.
 
-This is the improved version of my initial footwear analysis project. The dataset and dashboard were further refined after reviewing and testing the earlier implementation.
+The project was refined from its initial version after reviewing and testing the earlier implementation, with improvements in data structure, dashboard readability, visualization, and analytical presentation.
 
-**Highlights:**
+**Key Features:**
 
 - 📊 Interactive Excel Dashboard
 - 💰 Dynamic KPI Cards
@@ -70,25 +100,28 @@ This is the improved version of my initial footwear analysis project. The datase
 - 📦 Order Status Analysis
 - 🎛️ Interactive Slicers
 - 🧪 Dashboard Testing & Validation
-- 📐 Improved Data & Chart Readability
+- 📐 Improved Chart & Data Readability
 
-**Tools:** `Excel` `PivotTables` `PivotCharts` `Slicers` `Excel Formulas` `Data Visualization`
-
-👉 [View Version 2 Repository](https://github.com/DevanshGupta03/Indian-Footwear-Sales-Dashboard)
+**Impact:**  
+Transformed structured e-commerce data into a clean, decision-ready visual report using Excel-based analytical and dashboarding techniques.
 
 ---
 
-### 🇮🇳 Indian Sports Footwear E-Commerce Sales Analysis — Version 1
+### 🥈 [Indian Sports Footwear E-Commerce Sales Analysis — V1](https://github.com/DevanshGupta03/Indian-Footwear-Sales-Analysis)
 
-**Initial Excel Dashboard**
+**Tools:** Excel, PivotTables, PivotCharts, Slicers, Data Visualization
 
-The initial version of my Indian sports footwear sales analysis project.
+The foundational version of the footwear analysis project that established my practical experience with:
 
-This project established the foundation for the later refined version and provided practical experience with dataset preparation, PivotTables, PivotCharts, KPI analysis, slicers, and dashboard development.
+- Dataset preparation
+- PivotTables
+- PivotCharts
+- KPI analysis
+- Slicers
+- Dashboard development
+- Data visualization
 
-**Tools:** `Excel` `PivotTables` `PivotCharts` `Slicers` `Data Visualization`
-
-👉 [View Version 1 Repository](https://github.com/DevanshGupta03/Indian-Footwear-Sales-Analysis)
+This project provided the foundation for the later refined V2 dashboard.
 
 ---
 
@@ -96,113 +129,73 @@ This project established the foundation for the later refined version and provid
 
 ### 🟢 Current Focus
 
-- Advanced Excel
-- Python Fundamentals
-- Data Cleaning & Transformation
-- Data Visualization
-- Business-oriented Data Analysis
-- Practical Project Development
+| Area | Focus |
+| :--- | :--- |
+| 📊 **Excel** | Advanced Excel & Dashboarding |
+| 🐍 **Python** | Strengthening Programming Fundamentals |
+| 🧹 **Data** | Data Cleaning & Transformation |
+| 📈 **Visualization** | Data Visualization |
+| 💼 **Analysis** | Business-oriented Data Analysis |
+| 🛠️ **Projects** | Practical Project Development |
 
 > Currently focusing on strengthening fundamentals through consistent hands-on practice.
 
 ---
 
-## 🎓 Education
+## 🎓 Education & Training
 
-### Shivajirao Kadam Institute of Technology and Management
-
-**Bachelor of Technology (B.Tech.) — Computer Science and Engineering**
-
-**2021 – 2025** | **CGPA: 7.07 / 10**
-
----
-
-## 📜 Technical Training & Certification
-
-### KodNest Technologies Pvt. Ltd.
-
-**Full Stack & Database Training**  
-**Apr 2025 – Dec 2025**
-
-Completed structured technical training covering:
-
-- SQL database querying
-- MongoDB fundamentals
-- Software development practices
-- Programming fundamentals
-
-### Certification
-
-**Generative AI Prompt Engineering — upGrad**
+| Degree / Training | Institute | Duration | Details |
+| :--- | :--- | :---: | :--- |
+| **B.Tech (CSE)** | Shivajirao Kadam Institute of Technology & Management | 2021–2025 | CGPA: 7.07 / 10 |
+| **Full Stack & Database Training** | KodNest Technologies Pvt. Ltd. | Apr 2025–Dec 2025 | SQL, MongoDB, Programming Fundamentals |
+| **Generative AI Prompt Engineering** | upGrad | — | Prompt Engineering |
 
 ---
 
-## 🏆 Leadership & Activities
+## 🏆 Leadership & Extracurriculars
 
-### 📌 Placement Coordinator — SKITM
-
-Coordinated recruitment activities and pre-placement support logistics for **130+ students**.
-
-### 📸 Founder — OASIS Photography Club, SKITM
-
-Managed team operations and digital media documentation for university events.
-
-### 💻 Core Team Member — SKITECH Innothon 2K24
-
-Supported event execution and logistical workflows for a **national-level hackathon**.
-
----
-
-## 🔄 How I Learn
-
-```text
-Learn
-  ↓
-Practice
-  ↓
-Build
-  ↓
-Test
-  ↓
-Identify Problems
-  ↓
-Improve
-  ↓
-Document
-```
-
-My footwear analytics projects reflect this approach — starting with an initial implementation and later refining the analysis, dashboard structure, readability, and validation process.
+- 👔 **Placement Coordinator — SKITM:** Coordinated recruitment activities and pre-placement support logistics for **130+ students**.
+- 📸 **Founder — OASIS Photography Club:** Managed team operations and digital media documentation for university events.
+- 💻 **Core Team Member — SKITECH Innothon 2K24:** Supported event execution and logistical workflows for a **national-level hackathon**.
 
 ---
 
 ## 🎯 Areas of Interest
 
-`Data Analytics` `Microsoft Excel` `Python` `Data Visualization` `Business Analysis` `Business Intelligence`
-
----
-
-## 🤝 Let's Connect
-
-I'm interested in connecting with people working in **Data Analytics, Excel, Python, Data Visualization, and Business Intelligence**.
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/devansh-gupta-90aa14233">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.instagram.com/devansh_383_/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://github.com/DevanshGupta03">
-    <img src="https://img.shields.io/badge/GitHub-DevanshGupta03-black?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
+<p>
+  <img src="https://img.shields.io/badge/Data_Analytics-005571?style=for-the-badge" alt="Data Analytics"/>
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Microsoft Excel"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Data_Visualization-0078D4?style=for-the-badge" alt="Data Visualization"/>
+  <img src="https://img.shields.io/badge/Business_Analysis-0078D4?style=for-the-badge" alt="Business Analysis"/>
+  <img src="https://img.shields.io/badge/Business_Intelligence-F2C811?style=for-the-badge" alt="Business Intelligence"/>
 </p>
 
 ---
 
-<p align="center">
+
+## 🤝 Let's Connect & Collaborate!
+
+Interested in **Data Analytics, Excel, Python, Data Visualization, or Business Intelligence**?
+
+<br>
+
+<a href="https://www.linkedin.com/in/devansh-gupta-90aa14233">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="https://github.com/DevanshGupta03">
+  <img src="https://img.shields.io/badge/GitHub-DevanshGupta03-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+&nbsp;
+<a href="https://www.instagram.com/devansh_383_/">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+
+<br><br>
 
 ### 📊 Learning • Building • Improving
 
-Thanks for visiting my profile! 👋
+**Thank you for visiting my profile! 🚀**
 
-</p>
+</div>
