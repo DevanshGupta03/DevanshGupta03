@@ -79,49 +79,56 @@
 
 ## 🚀 Featured Projects
 
-### 🥇 [Indian Sports Footwear E-Commerce Sales Dashboard — V2](https://github.com/DevanshGupta03/Indian-Footwear-Sales-Dashboard)
+### 🥇 CS2 Player Performance & Tournament Analytics
 
-**Role:** Data Analyst  
-**Tools:** Excel, PivotTables, PivotCharts, Slicers, Formulas
+**Tools:** Excel, PivotTables, PivotCharts, Slicers, Excel Formulas
 
-An improved and interactive India-focused e-commerce analysis dashboard developed using **Microsoft Excel**.
+Interactive Excel dashboard analyzing **6,000 CS2 player performance records** across teams, maps, player roles, and fatigue levels.
 
-The project was refined from its initial version after reviewing and testing the earlier implementation, with improvements in data structure, dashboard readability, visualization, and analytical presentation.
-
-**Key Features:**
-
-- 📊 Interactive Excel Dashboard
-- 💰 Dynamic KPI Cards
-- 📈 Revenue Trend Analysis
-- 👟 Top Product Analysis
-- 🏷️ Brand Performance Analysis
-- 🗺️ State-wise Revenue Analysis
-- 👥 Customer Segment Analysis
-- 📦 Order Status Analysis
+**Highlights:**
+- 📊 Dynamic KPI Cards
+- 🎯 Team & Role Performance Analysis
+- 🗺️ Map-wise Win/Loss Analysis
+- 📈 Fatigue & Performance Analysis
+- 🏆 Dynamic Top 5 Players Table
 - 🎛️ Interactive Slicers
-- 🧪 Dashboard Testing & Validation
-- 📐 Improved Chart & Data Readability
 
-**Impact:**  
-Transformed structured e-commerce data into a clean, decision-ready visual report using Excel-based analytical and dashboarding techniques.
+🔗 **[View Project Repository](https://github.com/DevanshGupta03/cs2-player-performance-analytics)**
 
 ---
 
-### 🥈 [Indian Sports Footwear E-Commerce Sales Analysis — V1](https://github.com/DevanshGupta03/Indian-Footwear-Sales-Analysis)
+### 🥈 Indian Sports Footwear E-Commerce Sales Dashboard — V2
 
-**Tools:** Excel, PivotTables, PivotCharts, Slicers, Data Visualization
+**Tools:** Excel, PivotTables, PivotCharts, Slicers, Formulas
 
-The foundational version of the footwear analysis project that established my practical experience with:
+Improved and interactive Excel dashboard analyzing **India-focused e-commerce sales performance**.
+
+**Highlights:**
+- 📊 Dynamic KPIs
+- 💰 Revenue & Product Analysis
+- 🏷️ Brand Performance
+- 🗺️ State-wise Analysis
+- 👥 Customer Segmentation
+- 📦 Order Status Analysis
+
+🔗 **[View Project Repository](https://github.com/DevanshGupta03/Indian-Footwear-Sales-Dashboard)**
+
+---
+
+### 🥉 Indian Sports Footwear E-Commerce Sales Analysis — V1
+
+**Tools:** Excel, PivotTables, PivotCharts, Slicers
+
+Foundational Excel analytics project focused on developing practical skills in:
 
 - Dataset preparation
-- PivotTables
+- PivotTable analysis
 - PivotCharts
-- KPI analysis
-- Slicers
-- Dashboard development
-- Data visualization
+- KPI development
+- Interactive slicers
+- Dashboard creation
 
-This project provided the foundation for the later refined V2 dashboard.
+🔗 **[View Project Repository](https://github.com/DevanshGupta03/Indian-Footwear-Sales-Analysis)**
 
 ---
 
@@ -172,7 +179,6 @@ This project provided the foundation for the later refined V2 dashboard.
 </p>
 
 ---
-
 
 ## 🤝 Let's Connect & Collaborate!
 
