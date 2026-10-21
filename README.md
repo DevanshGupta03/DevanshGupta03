@@ -1,207 +1,123 @@
-<div align="center">
+ <div align="center">
 
-# 👋 Hi, I'm Devansh Gupta
+# Hey, I'm Devansh Gupta 👋
 
-### 📊 Aspiring Data Analyst | Excel | Python | Business Intelligence
+### Aspiring Data Analyst | Excel • Power BI • Python • SQL
 
-**B.Tech CSE graduate** focused on building practical skills in **Data Analytics, Data Visualization, and Business Analysis** through hands-on projects and continuous learning.
+**Computer Science Engineering Graduate | Class of 2025**
 
-> *Learning by building, testing, improving, and documenting real projects.*
+I’m passionate about data, problem-solving, and turning complex information into meaningful insights. I enjoy exploring datasets, discovering patterns, and presenting information through clear visualizations and dashboards.
 
-<!-- Profile Visitor Counter -->
-<img src="https://komarev.com/ghpvc/?username=DevanshGupta03&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+Currently, I’m strengthening my analytical skills and building a strong foundation in **Data Analytics and Business Intelligence** through continuous learning and hands-on practice.
 
-<br>
+*Curious mind. Analytical thinking. Continuous growth.*
 
 <p>
-  <a href="https://github.com/DevanshGupta03">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/devansh-gupta-90aa14233">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.instagram.com/devansh_383_/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
+<a href="https://github.com/DevanshGupta03">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/devansh-gupta-90aa14233">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 </p>
 
-<!-- GitHub Stats -->
-
-<img src="https://streak-stats.demolab.com?user=DevanshGupta03&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+<img src="https://komarev.com/ghpvc/?username=DevanshGupta03&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🙋‍♂️ A Little About Me
 
-- 🔍 Transforming raw data into meaningful and actionable business insights.
-- 📈 Hands-on experience with **Microsoft Excel** and interactive dashboard development.
-- 🐍 Currently strengthening my **Python** fundamentals for data analysis and manipulation.
-- 🧹 Interested in **Data Cleaning, Data Transformation, Data Visualization, and Reporting**.
-- 🚀 Continuously improving my technical and analytical skills by working with structured datasets and business-oriented scenarios.
+- 🎓 Computer Science Engineering graduate with an interest in analytics and technology.
+- 📊 Interested in understanding data and using it to uncover meaningful patterns and insights.
+- 🧩 Enjoy solving problems, exploring new concepts, and approaching challenges logically.
+- 📈 Interested in building dashboards and visual reports that make information easier to understand.
+- 🌱 Believe in learning by doing, experimenting, and improving through practice.
+- 🎯 Working towards becoming a skilled Data Analyst with strong technical and business understanding.
 
----
+## 🛠️ My Tech Stack
 
-## 🛠️ Skills & Tools
-
-### 📊 Data & Business Intelligence
-
-![Data Analysis](https://img.shields.io/badge/Data_Analysis-005571?style=for-the-badge)
-![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-005571?style=for-the-badge)
-![Data Transformation](https://img.shields.io/badge/Data_Transformation-005571?style=for-the-badge)
-![Data Visualization](https://img.shields.io/badge/Data_Visualization-0078D4?style=for-the-badge)
-![Business Intelligence](https://img.shields.io/badge/Business_Intelligence-F2C811?style=for-the-badge&logoColor=black)
-![Business Reporting](https://img.shields.io/badge/Business_Reporting-0078D4?style=for-the-badge)
-
-### 📈 Spreadsheets & Dashboards
-
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Pivot Tables](https://img.shields.io/badge/Pivot_Tables-4B8B3B?style=for-the-badge)
-![Pivot Charts](https://img.shields.io/badge/Pivot_Charts-4B8B3B?style=for-the-badge)
-![Slicers](https://img.shields.io/badge/Slicers-4B8B3B?style=for-the-badge)
-![KPI Analysis](https://img.shields.io/badge/KPI_Analysis-FF6F00?style=for-the-badge)
-![Dashboard Design](https://img.shields.io/badge/Dashboard_Design-FF6F00?style=for-the-badge)
-
-### 💻 Programming & Databases
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### ⚙️ Tools & Others
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8A2BE2?style=for-the-badge)
-
----
-
-## 🚀 Featured Projects
-
-### 🥇 CS2 Player Performance & Tournament Analytics
-
-**Tools:** Excel, PivotTables, PivotCharts, Slicers, Excel Formulas
-
-Interactive Excel dashboard analyzing **6,000 CS2 player performance records** across teams, maps, player roles, and fatigue levels.
-
-**Highlights:**
-- 📊 Dynamic KPI Cards
-- 🎯 Team & Role Performance Analysis
-- 🗺️ Map-wise Win/Loss Analysis
-- 📈 Fatigue & Performance Analysis
-- 🏆 Dynamic Top 5 Players Table
-- 🎛️ Interactive Slicers
-
-🔗 **[View Project Repository](https://github.com/DevanshGupta03/cs2-player-performance-analytics)**
-
----
-
-### 🥈 Indian Sports Footwear E-Commerce Sales Dashboard — V2
-
-**Tools:** Excel, PivotTables, PivotCharts, Slicers, Formulas
-
-Improved and interactive Excel dashboard analyzing **India-focused e-commerce sales performance**.
-
-**Highlights:**
-- 📊 Dynamic KPIs
-- 💰 Revenue & Product Analysis
-- 🏷️ Brand Performance
-- 🗺️ State-wise Analysis
-- 👥 Customer Segmentation
-- 📦 Order Status Analysis
-
-🔗 **[View Project Repository](https://github.com/DevanshGupta03/Indian-Footwear-Sales-Dashboard)**
-
----
-
-### 🥉 Indian Sports Footwear E-Commerce Sales Analysis — V1
-
-**Tools:** Excel, PivotTables, PivotCharts, Slicers
-
-Foundational Excel analytics project focused on developing practical skills in:
-
-- Dataset preparation
-- PivotTable analysis
-- PivotCharts
-- KPI development
-- Interactive slicers
-- Dashboard creation
-
-🔗 **[View Project Repository](https://github.com/DevanshGupta03/Indian-Footwear-Sales-Analysis)**
-
----
-
-## 📚 Currently Learning
-
-### 🟢 Current Focus
-
-| Area | Focus |
-| :--- | :--- |
-| 📊 **Excel** | Advanced Excel & Dashboarding |
-| 🐍 **Python** | Strengthening Programming Fundamentals |
-| 🧹 **Data** | Data Cleaning & Transformation |
-| 📈 **Visualization** | Data Visualization |
-| 💼 **Analysis** | Business-oriented Data Analysis |
-| 🛠️ **Projects** | Practical Project Development |
-
-> Currently focusing on strengthening fundamentals through consistent hands-on practice.
-
----
-
-## 🎓 Education & Training
-
-| Degree / Training | Institute | Duration | Details |
-| :--- | :--- | :---: | :--- |
-| **B.Tech (CSE)** | Shivajirao Kadam Institute of Technology & Management | 2021–2025 | CGPA: 7.07 / 10 |
-| **Full Stack & Database Training** | KodNest Technologies Pvt. Ltd. | Apr 2025–Dec 2025 | SQL, MongoDB, Programming Fundamentals |
-| **Generative AI Prompt Engineering** | upGrad | — | Prompt Engineering |
-
----
-
-## 🏆 Leadership & Extracurriculars
-
-- 👔 **Placement Coordinator — SKITM:** Coordinated recruitment activities and pre-placement support logistics for **130+ students**.
-- 📸 **Founder — OASIS Photography Club:** Managed team operations and digital media documentation for university events.
-- 💻 **Core Team Member — SKITECH Innothon 2K24:** Supported event execution and logistical workflows for a **national-level hackathon**.
-
----
-
-## 🎯 Areas of Interest
+**Data Analytics & Visualization**
 
 <p>
-  <img src="https://img.shields.io/badge/Data_Analytics-005571?style=for-the-badge" alt="Data Analytics"/>
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Microsoft Excel"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Data_Visualization-0078D4?style=for-the-badge" alt="Data Visualization"/>
-  <img src="https://img.shields.io/badge/Business_Analysis-0078D4?style=for-the-badge" alt="Business Analysis"/>
-  <img src="https://img.shields.io/badge/Business_Intelligence-F2C811?style=for-the-badge" alt="Business Intelligence"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" alt="Microsoft Excel"/>
+<img src="https://img.shields.io/badge/Data_Visualization-3776AB?style=flat-square" alt="Data Visualization"/>
+<img src="https://img.shields.io/badge/Business_Intelligence-005571?style=flat-square" alt="Business Intelligence"/>
 </p>
 
----
+**Programming & Data Handling**
 
-## 🤝 Let's Connect & Collaborate!
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
+</p>
 
-Interested in **Data Analytics, Excel, Python, Data Visualization, or Business Intelligence**?
+**Tools & Workflow**
 
-<br>
+<p>
+<img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+</p>
 
+## 📚 What I'm Exploring
+
+- **Data Analytics:** Data cleaning, exploratory data analysis (EDA), and identifying patterns.
+- **Power BI:** Interactive dashboards, data visualization, and DAX measures.
+- **Excel:** Advanced formulas, PivotTables, KPI analysis, and dashboard development.
+- **Python:** Programming fundamentals, NumPy, Pandas, and data manipulation.
+- **SQL:** Querying, filtering, joining, and summarizing structured data.
+- **Business Understanding:** Connecting analytical findings with meaningful business questions.
+
+I’m focused on building a strong foundation rather than simply learning tools — understanding how and why they are used matters just as much as knowing how to use them.
+
+## 🎓 Education
+
+**B.Tech in Computer Science & Engineering**
+
+Shivajirao Kadam Institute of Technology & Management, Indore
+
+2021–2025 · CGPA: 7.07/10
+
+## 🚀 Beyond the Classroom
+
+Outside technical learning, I have enjoyed taking initiative, collaborating with teams, and contributing to student activities.
+
+- 📸 **Founder of OASIS Photography Club** — Led a student team and contributed to photography, videography, and event documentation.
+- 🤝 **Placement Coordinator** — Supported placement activities and coordination for students.
+- 💻 **Hackathon Core Team Member** — Contributed to the organization and execution of a national-level hackathon.
+
+These experiences have helped me appreciate teamwork, responsibility, communication, and the importance of staying organized.
+
+## 📌 A Few Things I Believe In
+
+- Consistency beats occasional perfection.
+- Every dataset has something to teach.
+- Good analysis starts with asking the right questions.
+- The best way to learn is to build, experiment, and improve.
+- Growth comes from staying curious and being open to feedback.
+
+## 🤝 Let's Connect
+
+I'm always happy to connect with people interested in **Data Analytics, Business Intelligence, Technology, and Continuous Learning**.
+
+<p>
 <a href="https://www.linkedin.com/in/devansh-gupta-90aa14233">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
 </a>
-&nbsp;
 <a href="https://github.com/DevanshGupta03">
-  <img src="https://img.shields.io/badge/GitHub-DevanshGupta03-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"/>
 </a>
-&nbsp;
-<a href="https://www.instagram.com/devansh_383_/">
-  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
+</p>
 
-<br><br>
+<div align="center">
 
-### 📊 Learning • Building • Improving
+### Keep Learning. Keep Building. Keep Growing. 🚀
 
-**Thank you for visiting my profile! 🚀**
+*Thanks for stopping by!*
 
 </div>
